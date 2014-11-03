@@ -9,7 +9,7 @@ simply running
 
 This command also produces:
 
-* `model.tree` file containing the tree diagram of the data model,
+* `model.tree` – a file containing the tree diagram of the data model,
 * DSDL schemas (RELAX NG, Schematron and DSRL) that can be used for
   validating the XML instance document.
 

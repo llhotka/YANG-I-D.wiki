@@ -6,8 +6,10 @@ and figures (if any) and push them into the forked project
 repository. Put everything into the main directory, do not create any
 subdirectories.
 
-Move (`git mv`) the file project-README.md to README.md and add all
-necessary information about the project.
+Edit the file
+[README.md](https://github.com/llhotka/YANG-I-D/blob/master/README.md):
+remove the part above three dashes (`---`) and use the remaining
+template to add information about the project.
 
 The Makefile has to be updated as follows:
 
@@ -20,8 +22,8 @@ The Makefile has to be updated as follows:
   modules and submodules that comprise the data model. Use only module
   names without the `.yang` extension.
   
-* The `FIGURES` variable should contain names of files containing
-  tree diagrams, code snippets or other ascii art.
+* The `FIGURES` variable should contain names of files with figures,
+  including tree diagrams, code snippets or other ascii art.
 
 * The variables `EXAMPLE_BASE` and `EXAMPLE_TYPE` together determine
   the file name and type of an example XML instance of the data model
