@@ -12,3 +12,5 @@ Generic instructions for using projects based on
 
 * [[Running make|Make]]
 
+* [[Using xml2rfc citation libraries|Using-xml2rfc-citations-libraries]]
+
